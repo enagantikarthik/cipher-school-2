@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log Mood</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <h1>Mental Health Simulator</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="mood.html">Log Mood</a></li>
+            <li><a href="activities.html">Activities</a></li>
+            <li><a href="quotes.html">Quotes</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <h2>Log Your Mood</h2>
+        <div class="form-container">
+            <input type="number" id="userId" placeholder="Your User ID">
+            <select id="mood">
+                <option value="Happy">Happy</option>
+                <option value="Sad">Sad</option>
+                <option value="Anxious">Anxious</option>
+            </select>
+            <input type="number" id="intensity" placeholder="Intensity (1-10)" min="1" max="10">
+            <textarea id="notes" placeholder="Notes"></textarea>
+            <button onclick="logMood()">Log Mood</button>
+        </div>
+        <p id="mood-message"></p>
+        <h3>Your Mood History</h3>
+        <div id="mood-history"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
